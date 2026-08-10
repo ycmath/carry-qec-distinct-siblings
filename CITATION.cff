@@ -4,7 +4,8 @@ authors:
   - family-names: Yang
     given-names: Won Chul
 title: "The Dual-Rail Carry and the Bockstein Obstructions of CSS Codes Are Distinct Siblings: a Scoped No-Go"
-version: v1.0.0
+version: v1.0.2
 date-released: 2026-08-10
+doi: 10.5281/zenodo.21869871
 license: Apache-2.0
 repository-code: "https://github.com/ycmath/carry-qec-distinct-siblings"
