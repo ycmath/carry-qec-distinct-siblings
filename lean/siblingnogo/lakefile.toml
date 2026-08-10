@@ -1,0 +1,5 @@
+name = "SiblingNoGo"
+defaultTargets = ["SiblingNoGo"]
+
+[[lean_lib]]
+name = "SiblingNoGo"

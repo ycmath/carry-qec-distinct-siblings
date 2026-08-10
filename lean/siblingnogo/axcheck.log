@@ -1,0 +1,27 @@
+'SiblingNoGo.pow_split' depends on axioms: [propext, Quot.sound]
+'SiblingNoGo.order_two_classification' depends on axioms: [propext, Quot.sound]
+'SiblingNoGo.halfpow_even' depends on axioms: [propext, Quot.sound]
+'SiblingNoGo.native_ladder_stops' depends on axioms: [propext, Quot.sound]
+'SiblingNoGo.m1_nonzero' does not depend on any axioms
+'SiblingNoGo.no_persistent_nonzero' depends on axioms: [propext]
+'SiblingNoGo.z1_m1' does not depend on any axioms
+'SiblingNoGo.z1_m2' does not depend on any axioms
+'SiblingNoGo.z1_m3' does not depend on any axioms
+'SiblingNoGo.z1_m4' does not depend on any axioms
+'SiblingNoGo.b1_m1' does not depend on any axioms
+'SiblingNoGo.b1_m2' does not depend on any axioms
+'SiblingNoGo.b1_m3' does not depend on any axioms
+'SiblingNoGo.b1_m4' does not depend on any axioms
+'SiblingNoGo.h1_card_m1' does not depend on any axioms
+'SiblingNoGo.h1_card_m2' does not depend on any axioms
+'SiblingNoGo.h1_card_m3' does not depend on any axioms
+'SiblingNoGo.h1_card_m4' does not depend on any axioms
+'SiblingNoGo.doubles_inj' depends on axioms: [propext, Quot.sound]
+'SiblingNoGo.hom_classify' depends on axioms: [propext]
+'SiblingNoGo.no_five_distinct' depends on axioms: [propext]
+'SiblingNoGo.persistent_zero_obstruction' does not depend on any axioms
+'SiblingNoGo.theta_is_cycle' depends on axioms: [propext, Quot.sound]
+'SiblingNoGo.bockstein_value' depends on axioms: [propext, Quot.sound]
+'SiblingNoGo.not_in_even_plane' does not depend on any axioms
+'SiblingNoGo.span_even_parity' does not depend on any axioms
+'SiblingNoGo.target_odd_parity' does not depend on any axioms

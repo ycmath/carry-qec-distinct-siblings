@@ -1,0 +1,66 @@
+====================================================================
+REPLAY 1 -- NATIVE UNTWISTED LADDER AND FIRST BOCKSTEIN
+Klein four-group V4 = {1, P, s, sP}; exact integer / F2 arithmetic
+====================================================================
+
+--------------------------------------------------------------------
+Section 0. The group V4 and the character chi
+--------------------------------------------------------------------
+  element :    1    P    s   sP
+  chi     :    0    1    1    0
+  x       :    0    1    0    1
+  y       :    0    0    1    1
+
+[PASS] chi is a homomorphism V4 -> F2
+[PASS] chi = x + y pointwise
+[PASS] kernel of chi is {1, sP}
+
+--------------------------------------------------------------------
+Section 1. Native untwisted ladder Hom(V4, Z/2^m), m = 1..6
+--------------------------------------------------------------------
+   m | modulus | #Hom | generator images | images mod 2
+  ---+---------+------+------------------+-------------
+   1 |       2 |    4 | {0, 1}           | {0, 1}
+   2 |       4 |    4 | {0, 2}           | {0}
+   3 |       8 |    4 | {0, 4}           | {0}
+   4 |      16 |    4 | {0, 8}           | {0}
+   5 |      32 |    4 | {0, 16}          | {0}
+   6 |      64 |    4 | {0, 32}          | {0}
+
+[PASS] each level has exactly 4 homomorphisms (|Hom| = 4)
+[PASS] generator images lie in {0, 2^(m-1)} for m = 1..6
+[PASS] for m >= 2 every generator image reduces to 0 mod 2
+[PASS] reduction H^1(V4;Z/2^m) -> H^1(V4;F2) has zero image for m >= 2
+[PASS] image of Hom(V4;Z/2^(m+1)) -> Hom(V4;Z/2^m) is {0}, m = 1..5
+
+  compatible systems (theta_1, ..., theta_6): 4
+[PASS] every compatible system has theta_m = 0 for m = 1..5
+[PASS] inverse limit of the native ladder is 0
+
+--------------------------------------------------------------------
+Section 2. First Bockstein beta(chi) from 0 -> Z/2 -> Z/4 -> Z/2 -> 0
+--------------------------------------------------------------------
+[PASS] every numerator lift(g)+lift(h)-lift(gh) is even
+
+  beta(chi)(g,h), rows indexed by g, columns by h:
+          1   P   s  sP
+     1    0   0   0   0
+     P    0   1   1   0
+     s    0   1   1   0
+    sP    0   0   0   0
+
+  nonzero cells: (P,P), (P,s), (s,P), (s,s)
+[PASS] beta(chi) is nonzero exactly on (P,P), (P,s), (s,P), (s,s)
+[PASS] beta(chi) is a 2-cocycle (delta beta = 0)
+
+  full inhomogeneous bar complex over F2 (cochains not normalized):
+  dim C^2 = 16, dim Z^2 = 5, dim B^2 = 2, dim H^2(V4;F2) = 3
+[PASS] dim H^2(V4;F2) = 3 (basis x^2, xy, y^2)
+[PASS] beta(chi) is cohomologous to x^2 + y^2
+[PASS] x^2 + y^2 is the class chi^2 (chi = x + y)
+[PASS] beta(chi) is not a coboundary, i.e. chi^2 != 0 in H^2(V4;F2)
+[PASS] beta(chi) is not cohomologous to xy
+
+====================================================================
+VERDICT: ALL PASS
+====================================================================
