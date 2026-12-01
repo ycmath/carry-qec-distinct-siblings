@@ -80,11 +80,17 @@ lake build
 ## Scope
 
 Axiom-scoped no-go (not a claim about arbitrary unconstrained
-assignments); V₄/D4 only; substrate correspondences deferred; level ≠
+assignments); V₄/D4 only; substrate correspondences deferred here (subsequently established in companion #15, DOI: 10.5281/zenodo.24722511, and #16, DOI: 10.5281/zenodo.24722581); level ≠
 degree on both sides.
 
 ## Companion releases
 
+- *From the Twisted Carry Defect to the Weyl–Clifford Operator Atlas*:
+  https://github.com/ycmath/dual-rail-weyl-clifford-atlas
+  (DOI: 10.5281/zenodo.24722511) — positive Weyl–Clifford substrate sequel (§9).
+- *Native Phase-Polynomial Execution, Optimal Deep Boundary Identification, and the Single-Hadamard Mixing Dichotomy on the Flat Weyl Operator Chart*:
+  https://github.com/ycmath/weyl-chart-boundary-identification
+  (DOI: 10.5281/zenodo.24722581) — dynamic Weyl-chart execution & boundary identification sequel.
 - *Carry and Associator Decouple by Bidegree*:
   https://github.com/ycmath/carry-bidegree-decoupling
   (DOI: 10.5281/zenodo.21869439) — the carry as socle differential.

@@ -194,7 +194,7 @@ The negation-cost filtration dec(f) of [8, 9] assigns to each resolved-face func
 ## 9. Scope, and what is not claimed
 
 - **Axiom-scoped no-go.** §7.3. No claim is made about assignments violating A–F, and no claim of the form "no relation of any kind exists".
-- **Substrate correspondences are not treated.** Identifications of combinatorial substrates (e.g. between meet-only clone data and Pauli-group data) are a separate, positive topic, not needed above and deferred to future work; nothing here depends on them.
+- **Substrate correspondences are not treated.** Identifications of combinatorial substrates (e.g. between meet-only clone data and Pauli-group data) are a separate, positive topic, not needed above and deferred in this paper (subsequently established via δ_m(d_m) = xy ∈ H²(V₄; 𝔽₂) in companion [13], with dynamic Weyl-chart execution and boundary identification in [14]); nothing here depends on them.
 - **V₄ / D4 only.** Larger De Morgan lattices are open.
 - **Level ≠ degree, on both sides.** The carrier's dec-level and the Clifford level are coefficient/filtration parameters; both obstruction theories are degree-one. Nothing here moves either out of degree one.
 - **The external anchor is cited, not re-proved.** All claims about the CSS framework are statement-level citations of [1] (verified against the v2 text); our own computations are confined to the carrier side and to the elementary witness complex of §6.1.
@@ -253,5 +253,9 @@ The mathematics is the author's, developed inside the author's carrier programme
 [11] W. C. Yang, *No Genuine Degree-Three De Morgan Cohomology of the Dual-Rail Carrier, in Either Characteristic*, 2026. GitHub: https://github.com/ycmath/demorgan-degree-three-no-go, doi:10.5281/zenodo.21868927
 
 [12] N. D. Belnap, *A useful four-valued logic*, in: J. M. Dunn, G. Epstein (eds.), Modern Uses of Multiple-Valued Logic, Reidel, 1977, pp. 5–37. doi:10.1007/978-94-010-1161-7_2
+
+[13] W. C. Yang, *From the Twisted Carry Defect to the Weyl–Clifford Operator Atlas: Central-Extension Realization, 𝔽₄ Graeco-Latin Interleaving, and Epistemic Dual-Rail Holography*, 2026. GitHub: https://github.com/ycmath/dual-rail-weyl-clifford-atlas, doi:10.5281/zenodo.24722511
+
+[14] W. C. Yang, *Native Phase-Polynomial Execution, Optimal Deep Boundary Identification, and the Single-Hadamard Mixing Dichotomy on the Flat Weyl Operator Chart*, 2026. GitHub: https://github.com/ycmath/weyl-chart-boundary-identification, doi:10.5281/zenodo.24722581
 
 Series hub: https://github.com/ycmath/dual-rail-carrier-program
