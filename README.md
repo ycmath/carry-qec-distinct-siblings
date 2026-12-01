@@ -87,16 +87,16 @@ degree on both sides.
 
 - *Carry and Associator Decouple by Bidegree*:
   https://github.com/ycmath/carry-bidegree-decoupling
-  (DOI: 10.5281/zenodo.21869440) — the carry as socle differential.
+  (DOI: 10.5281/zenodo.21869439) — the carry as socle differential.
 - *No Genuine Degree-Three De Morgan Cohomology*:
   https://github.com/ycmath/demorgan-degree-three-no-go
-  (DOI: 10.5281/zenodo.21868976) — degree-axis rigidity.
+  (DOI: 10.5281/zenodo.21868927) — degree-axis rigidity.
 - *The Price of NOT on D4*:
   https://github.com/ycmath/price-of-not-on-d4
   (DOI: 10.5281/zenodo.21800033) — ν = dec (the level filtration).
 - *The Cohomological Price of NOT*:
   https://github.com/ycmath/cohomological-price-of-not
-  (DOI: 10.5281/zenodo.21775055).
+  (DOI: 10.5281/zenodo.21774597).
 
 ## Authorship & provenance
 

@@ -246,11 +246,11 @@ The mathematics is the author's, developed inside the author's carrier programme
 
 [8] W. C. Yang, *The Price of NOT on D4*, 2026. GitHub: https://github.com/ycmath/price-of-not-on-d4, doi:10.5281/zenodo.21800033
 
-[9] W. C. Yang, *The Cohomological Price of NOT*, 2026. GitHub: https://github.com/ycmath/cohomological-price-of-not, doi:10.5281/zenodo.21775055
+[9] W. C. Yang, *The Cohomological Price of NOT*, 2026. GitHub: https://github.com/ycmath/cohomological-price-of-not, doi:10.5281/zenodo.21774597
 
-[10] W. C. Yang, *Carry and Associator Decouple by Bidegree: the Socle Differential of the Dual-Rail Carrier*, 2026. GitHub: https://github.com/ycmath/carry-bidegree-decoupling, doi:10.5281/zenodo.21869440
+[10] W. C. Yang, *Carry and Associator Decouple by Bidegree: the Socle Differential of the Dual-Rail Carrier*, 2026. GitHub: https://github.com/ycmath/carry-bidegree-decoupling, doi:10.5281/zenodo.21869439
 
-[11] W. C. Yang, *No Genuine Degree-Three De Morgan Cohomology of the Dual-Rail Carrier, in Either Characteristic*, 2026. GitHub: https://github.com/ycmath/demorgan-degree-three-no-go, doi:10.5281/zenodo.21868976
+[11] W. C. Yang, *No Genuine Degree-Three De Morgan Cohomology of the Dual-Rail Carrier, in Either Characteristic*, 2026. GitHub: https://github.com/ycmath/demorgan-degree-three-no-go, doi:10.5281/zenodo.21868927
 
 [12] N. D. Belnap, *A useful four-valued logic*, in: J. M. Dunn, G. Epstein (eds.), Modern Uses of Multiple-Valued Logic, Reidel, 1977, pp. 5–37. doi:10.1007/978-94-010-1161-7_2
 
